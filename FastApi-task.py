@@ -8,15 +8,15 @@ class EchoData(BaseModel):
 
 @app.get('/health')
 async def health():
-    return{'status':'healthy'}
+    return{'status':'healthy ......'}
 
 
 @app.get('/hello')
 async def hello(name : str = 'world'):
-    return{'message' : f'hello ....{name}'}
+    return{'message' : f'hello ........{name}'}
 
 
 @app.post('/echo')
 async def echo(data :EchoData):
-    return{'echo' :data.message}
-  
+    return{'echo.........' :data.message}
+
